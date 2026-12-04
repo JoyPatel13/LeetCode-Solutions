@@ -430,6 +430,7 @@
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/JoyPatel13/LeetCode-Solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/JoyPatel13/LeetCode-Solutions/tree/master/2300-successful-pairs-of-spells-and-potions) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/JoyPatel13/LeetCode-Solutions/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
+| [3884-first-matching-character-from-both-ends](https://github.com/JoyPatel13/LeetCode-Solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Matrix
 |  |
 | ------- |
@@ -495,6 +496,7 @@
 | [3499-maximize-active-section-with-trade-i](https://github.com/JoyPatel13/LeetCode-Solutions/tree/master/3499-maximize-active-section-with-trade-i) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/JoyPatel13/LeetCode-Solutions/tree/master/3517-smallest-palindromic-rearrangement-i) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/JoyPatel13/LeetCode-Solutions/tree/master/3841-palindromic-path-queries-in-a-tree) |
+| [3884-first-matching-character-from-both-ends](https://github.com/JoyPatel13/LeetCode-Solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Counting Sort
 |  |
 | ------- |
